@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 📌 Projeto Tela de Login – Next.js + TailwindCSS
 
-## Getting Started
+[![Next.js](https://img.shields.io/badge/Next.js-14-black?logo=next.js)](https://nextjs.org/)
+[![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3.0-38B2AC?logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-First, run the development server:
+Licença MIT, você pode copiar, alterar e usar esse código em seu projeto, inclusive comercialmente, contanto que mantenha os créditos do autor original.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+Este projeto é um desafio utilizando **Next.js (App Router)** e **TailwindCSS**, implementando uma tela de **login** que consome um endpoint de autenticação e redireciona para a rota **home** em caso de sucesso.
+
+---
+
+## 🚀 Tecnologias utilizadas
+
+- [Next.js 14+](https://nextjs.org/) – Framework React
+- [TailwindCSS](https://tailwindcss.com/) – Estilização
+- [TypeScript](https://www.typescriptlang.org/) – Tipagem estática
+
+---
+
+## 📂 Estrutura de pastas
+
+```
+/app
+  /login
+    page.tsx   → Tela de Login
+  /home
+    page.tsx   → Tela Home
+  layout.tsx   → Layout global
+  globals.css  → Estilos globais (Tailwind)
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+---
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔑 Autenticação
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Endpoint usado:**
+  ```
+  POST https://playtopiax.com:6100/api/Auth/login
+  ```
+- **Credenciais de exemplo:**
+  ```
+  Username: robert@robert.com
+  Password: ********
+  ```
 
-## Learn More
+Se o login for válido → redireciona para `/home`.  
+Caso contrário → mostra mensagem de erro.
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🖼️ Layout
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- Tela de **Login** dividida em 2 colunas:
 
-## Deploy on Vercel
+  - Lado esquerdo → fundo com gradiente
+  - Lado direito → formulário de login
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- Tela **Home** com mensagem de boas-vindas.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
