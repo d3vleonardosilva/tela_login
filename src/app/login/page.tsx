@@ -39,6 +39,7 @@ export default function LoginPage() {
       {/* Lado Esquerdo - Imagem */}
       <div className="hidden md:flex w-1/2 bg-gradient-to-br from-purple-700 via-pink-600 to-indigo-900 items-center justify-center text-white">
         <h1 className="text-4xl font-bold">¡Hola de nuevo!</h1>
+        <title />
       </div>
 
       {/* Lado Direito - Formulário */}
