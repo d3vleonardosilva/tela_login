@@ -1,7 +1,6 @@
-import React from "react";
+import { redirect } from "next/navigation";
 
-const page = () => {
-  return <div>page em app</div>;
-};
-
-export default page;
+// Redireciona a raiz do site para a rota de login
+export default function Page() {
+  redirect("/login");
+}

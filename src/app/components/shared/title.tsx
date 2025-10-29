@@ -1,8 +1,20 @@
-import React from 'react'
+import React from "react";
 
-export const title = () => {
-  return (
-    <h1>title</h1>
-  )
+interface TitleProps {
+  text: string;
+  className?: string;
 }
 
+export const Title = ({ text, className }: TitleProps) => {
+  const lines = text.split("\n");
+  return (
+    <h1 className={`text-4xl font-bold mb-4 ${className || ""}`}>
+      {lines.map((line, idx) => (
+        <React.Fragment key={idx}>
+          {line}
+          {idx < lines.length - 1 && <br />}
+        </React.Fragment>
+      ))}
+    </h1>
+  );
+};
